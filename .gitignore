@@ -1,0 +1,9 @@
+# Wi-Fi credentials
+VFRLights/arduino_secrets.h
+# Large source art kept locally only (GitHub caps files at 100 MB)
+map/source/
+# Build output
+build/
+*.bin
+*.elf
+map/map-24x36.jpg
